@@ -321,6 +321,10 @@ paths:
               schema:
                 $ref: "#/components/schemas/FHIRBundleSearchsetResultsBundle"
               examples:
+                hiv_positive:
+                  summary: HIV antigen test - positive example
+                  value:
+                    $ref: '../examples/fhir/hiv/observation_reactive_with_contact.example.json'
                 hiv_negative:
                   summary: HIV antigen test — negative result
                   value:
